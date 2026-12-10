@@ -1,0 +1,6 @@
+kondisi,metode_terpilih,CER_mentah,WER_mentah,CER_basic,WER_basic,CER_lanjutan,WER_lanjutan
+BURAM,bgdiv_otsu,0.836,0.993,,,0.82,0.988
+GELAP,stretch,0.54,0.918,,,0.497,0.871
+KONTRAS RENDAH,clahe,0.5,0.954,,,0.512,0.965
+NORMAL,warp_saja,0.486,0.885,,,0.482,0.878
+PERSPEKTIF MIRING,clahe,0.7,0.969,,,0.698,0.961
