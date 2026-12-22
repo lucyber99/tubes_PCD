@@ -8,7 +8,7 @@
 
 Tugas besar mata kuliah Pengolahan Citra Digital (IF25-40410) Kelas RB, Teknik Informatika Institut Teknologi Sumatera.
 
-Proyek ini tujuannya untuk merapikan foto catatan kuliah tulisan tangan (buram, gelap, kontras rendah, atau miring) agar lebih mudah dibaca OCR. Perbaikan dilakukan dengan metode pengolahan citra klasik—CLAHE, *contrast stretching*, *gamma correction*, *unsharp masking*, dan koreksi perspektif—lalu diuji menggunakan EasyOCR dan dievaluasi tingkat salah bacanya (CER dan WER) dengan JiWER, serta kami menyediakan demo sederhana berbasis Streamlit.
+Proyek ini tujuannya untuk merapikan foto catatan kuliah tulisan tangan (buram, gelap, kontras rendah, atau miring) agar lebih mudah dibaca OCR. Perbaikan dilakukan dengan metode pengolahan citra klasik (CLAHE), *contrast stretching*, *gamma correction*, *unsharp masking*, dan koreksi perspektif yang diuji menggunakan EasyOCR dan dievaluasi tingkat salah bacanya (CER dan WER) dengan JiWER, serta kami menyediakan demo sederhana berbasis Streamlit.
 
 ## Struktur Folder
 - `Evaluasi/` — hasil pengujian dan analisis
